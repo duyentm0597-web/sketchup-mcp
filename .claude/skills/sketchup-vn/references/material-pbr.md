@@ -1,0 +1,4 @@
+# PBR và thư viện vật liệu
+Vật liệu gỗ, veneer, laminate, đá, gạch, sơn, vải, kim loại, kính: map base color sRGB, roughness/metallic/normal/displacement theo renderer (data map non-color khi phù hợp). Kích thước texture thực, vân đúng hướng, tránh lặp và mặt phẳng thiếu chiều sâu. Ghi thông số từ nhà cung cấp hoặc nhãn đề xuất.
+SketchUp native chỉ lưu màu/texture cơ bản; PBR, normal, IES và các shader nâng cao phụ thuộc V-Ray/D5/Enscape, không giả định Ruby API tạo được. Giữ material ID ổn định khi sync; remap renderer trên bản sao, lưu asset path tương đối khi khả thi.
+Dùng asset có quyền (Poly Haven CC0, ambientCG CC0, hoặc nguồn có license phù hợp); không tải tài nguyên lậu. Không nhúng ảnh riêng/asset thương mại vào repo công khai. Kiểm map thiếu, seam, clipping, bump quá mạnh, reflection cháy, kính sai độ dày. Đầu ra material register gồm ID, source, license, real scale, renderer mapping.

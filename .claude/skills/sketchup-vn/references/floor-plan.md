@@ -1,0 +1,7 @@
+# Thiết kế mặt bằng tự động
+1. Tạo room program theo tầng: tên, người dùng, diện tích mục tiêu, kích thước tối thiểu do brief/quy định xác nhận, adjacency, riêng tư, daylight, thông gió, thiết bị, cửa và lối đi. Dùng polygon ranh xây dựng hợp lệ thay cho chữ nhật giả nếu đất méo.
+2. Sinh ít nhất 2–3 phương án khác biệt: trục lưu thông, vị trí cầu thang, giếng trời/sân trong, bếp/WC và phòng ngủ. Xếp phòng theo công năng, wet core chồng tầng, đường ống khả thi, chỗ xe và quay đầu nếu cần. Không tự đặt cửa sổ xuyên tường giáp ranh.
+3. Kiểm diện tích từng phòng, tường, giao thông, khoảng trống và tổng tầng; kiểm polygon nằm trong ranh, không chồng, cửa mở, hành lang, đồ đạc và đường thoát, cầu thang liên tầng, giếng trời xuyên tầng đúng vị trí. Tính bậc theo cao độ thật; điều kiện an toàn và quy chuẩn do chuyên gia xác nhận. Không coi điểm tối ưu là chứng nhận.
+4. Chấm phương án theo công năng, chiếu sáng, thông gió, lưu thông, riêng tư, khả thi thi công, chi phí; giải thích đánh đổi. Có thể đề xuất một phương án ưu tiên rồi yêu cầu duyệt trước dựng chi tiết.
+5. Dùng Shapely/Clipper2 để test polygon nếu có; floorplan-optimizer là ứng viên nghiên cứu không phải SketchUp extension. Dữ liệu JSON mm → Ruby/MCP tạo tường, sàn, openings, stairs theo group; không dựng theo hình ảnh thiếu scale.
+Đầu ra: plan từng tầng, bảng diện tích, 2–3 option, sơ đồ giao thông, kích thước và RFI; xuất top orthographic PDF/PNG/DXF nếu backend hỗ trợ.

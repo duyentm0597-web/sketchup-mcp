@@ -1,0 +1,2 @@
+# SketchUp VN Big Skill
+Copy thư mục `sketchup-vn` vào `.claude/skills/` của dự án hoặc `%USERPROFILE%\.claude\skills\` trên Windows. Trong Claude Code gõ `/sketchup-vn thiết kế nhà phố` hoặc `/sketchup-vn render ánh sáng`. Dùng cùng SketchUp MCP đã cài và kiểm phiên bản, hoặc tạo script Ruby có thể review. Skill chỉ hướng dẫn nghiệp vụ; chưa cài plugin, chưa chạy SketchUp 2022/render engine. Không chứa dữ liệu khách hàng.
